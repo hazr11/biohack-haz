@@ -1,0 +1,107 @@
+gene,mechanism,genetic,drug_status,experimental,tier,note,source
+TNF,TNF signalling,GWAS,approved,yes,1,infliximab adalimumab certolizumab golimumab,approved-drug reviews (Karger DDI 2024)
+ITGA4,leukocyte trafficking,GWAS,approved,yes,1,natalizumab/vedolizumab partner; ITGA4+ macrophages expanded in CD_inflamed,Karger DDI; Alegbe 2026
+ITGB7,leukocyte trafficking,GWAS,approved,yes,1,vedolizumab (a4b7),Karger DDI
+MADCAM1,leukocyte trafficking,,trial,yes,2,ontamalimab,pipeline reviews
+CCR9,leukocyte trafficking,,trial,yes,3,vercirnon (failed P3),pipeline reviews
+IL12B,IL-23/Th17,GWAS,approved,yes,1,ustekinumab p40,Karger DDI
+IL23A,IL-23/Th17,,approved,yes,1,risankizumab guselkumab mirikizumab p19,Oregon Clinic 2026
+IL23R,IL-23/Th17,GWAS coding,approved,yes,1,Icotyde oral IL-23R peptide (J&J),Clinical Leader DDW 2026
+JAK1,JAK-STAT,,approved,yes,1,upadacitinib filgotinib,Oregon Clinic 2026
+JAK2,JAK-STAT,GWAS,approved,yes,1,tofacitinib,Karger DDI
+JAK3,JAK-STAT,,approved,yes,2,tofacitinib (pan-JAK),Karger DDI
+TYK2,JAK-STAT,GWAS,trial,yes,1,TYK2 inhibitors in IBD trials,pipeline reviews
+STAT3,JAK-STAT,GWAS,,yes,2,IL-23/IL-6/OSM downstream,GWAS
+S1PR1,leukocyte trafficking,,approved,yes,1,ozanimod etrasimod,Karger DDI
+S1PR5,leukocyte trafficking,,approved,,2,ozanimod/etrasimod target,Karger DDI
+TNFSF15,TL1A/DR3,GWAS,trial P3,yes,1,tulisokibart duvakitug afimkibart; anti-fibrotic potential,Healio Aug 2026
+TNFRSF25,TL1A/DR3,,,yes,2,DR3 receptor of TL1A,Healio Aug 2026
+OSM,OSM-stromal,,trial,yes,1,predicts anti-TNF failure; macrophage/monocyte source,West Nat Med 2017
+OSMR,OSM-stromal,,,yes,1,expressed on inflammatory stromal cells/fibroblasts,West Nat Med 2017
+IL6,IL-6 family,,trial,yes,2,OSM->stromal IL-6; olamkicept (sgp130) trials,West Nat Med 2017
+IL6ST,IL-6 family,,trial,yes,2,gp130; olamkicept,pipeline reviews
+ICAM1,leukocyte trafficking,,trial,yes,2,OSM-induced in stroma; alicaforsen,West Nat Med 2017
+IL11,fibrosis/ECM,,,yes,2,fibroblast IL-11 linked to fibrostenosis,Ther Adv Gastroenterol 2025
+TWIST1,fibrosis/ECM,,,yes,2,TWIST1+FAP+ fibroblasts drive CD fibrosis,Zhang JCI 2024
+FAP,fibrosis/ECM,,,yes,2,FAP+ fibroblasts highest ECM; interact with inflammatory monocytes,Zhang JCI 2024; Ke JCI 2024
+SLAMF1,myeloid-stromal,,,yes,3,CD150+ inflammatory monocytes drive fibrostenosis,Ke JCI 2024
+CXCL9,interferon/macrophage,,,yes,2,CXCL9+ macrophages induce TWIST1 via IL-1b/TGF-b,Zhang JCI 2024
+IL1B,IL-1/inflammasome,,,yes,2,myeloid IL-1b drives fibroblast activation,Zhang JCI 2024
+TGFB1,fibrosis/ECM,,,yes,2,fibrosis driver,Zhang JCI 2024; Rieder 2024
+TREM1,myeloid activation,,,yes,2,TREM-1+ immature macrophages pathogenic; anti-TNF non-response,JCC 2021 TREM-1+ macrophage paper; Prins Front Immunol 2021
+NOD2,innate sensing/autophagy,GWAS coding,,yes,1,strongest CD gene; myeloid,Sazonovs 2022
+ATG16L1,innate sensing/autophagy,GWAS coding,,yes,1,autophagy,Huang 2017 fine-mapping
+IRGM,innate sensing/autophagy,GWAS,,yes,2,autophagy,GWAS
+LRRK2,innate sensing/autophagy,GWAS coding,,yes,2,myeloid kinase; inhibitors exist,Sazonovs 2022
+CARD9,innate sensing/autophagy,GWAS coding,,yes,2,myeloid signalling,Huang 2017
+PTPN22,innate sensing/autophagy,GWAS,,yes,2,,GWAS
+IL10,IL-10 regulation,GWAS,,yes,2,,GWAS
+IL10RA,IL-10 regulation,monogenic,,yes,2,VEO-IBD,monogenic IBD
+IL10RB,IL-10 regulation,monogenic,,yes,2,VEO-IBD,monogenic IBD
+PTGER4,prostaglandin,GWAS,,yes,2,,Huang 2017
+SMAD3,fibrosis/ECM,GWAS,,yes,2,stricturing CD,GWAS
+CCR6,chemokine,GWAS,,yes,3,,GWAS
+CCL2,monocyte recruitment,,,yes,2,monocyte influx (S100A8/9+ monocytes expanded),general
+CCR2,monocyte recruitment,,,yes,2,,general
+S100A8,myeloid activation,,biomarker,yes,3,calprotectin; biomarker not drug target,general
+CD40,costimulation,GWAS,trial,yes,2,,GWAS
+IL18RAP,IL-1/inflammasome,GWAS,,yes,3,,GWAS
+IL1R1,IL-1/inflammasome,GWAS,,yes,2,,GWAS
+SLC39A8,metabolism,GWAS coding,,,3,,Sazonovs 2022
+MST1,macrophage signalling,GWAS coding,,,3,MST1 R689C,Sazonovs 2022
+MAML2,Notch (myeloid),sc-eQTL,,yes,2,myeloid effector gene,Alegbe Nature 2026
+PSEN2,Notch (myeloid),sc-eQTL,,yes,2,myeloid effector gene,Alegbe Nature 2026
+ZMIZ1,Notch (myeloid),sc-eQTL,,yes,2,myeloid effector gene,Alegbe Nature 2026
+IL22,epithelial barrier,,trial,yes,3,,pipeline reviews
+PDE4B,cAMP signalling,,trial,,3,apremilast trials,pipeline reviews
+TNFAIP3,NF-kB regulation,GWAS,,yes,2,,IIBDGC GWAS
+NFKB1,NF-kB regulation,GWAS,,yes,3,,IIBDGC GWAS
+REL,NF-kB regulation,GWAS,,yes,3,,IIBDGC GWAS
+RIPK2,innate sensing/autophagy,GWAS,trial,yes,2,NOD2 kinase; RIPK2 inhibitors,IIBDGC GWAS
+ICOSLG,costimulation,GWAS,,yes,3,,IIBDGC GWAS
+FCGR2A,myeloid activation,GWAS,,yes,2,,IIBDGC GWAS
+IRF5,interferon/macrophage,GWAS,,yes,2,macrophage inflammatory TF,IIBDGC GWAS
+IFNGR2,interferon/macrophage,GWAS,,yes,3,,IIBDGC GWAS
+IFNG,interferon/macrophage,,trial,yes,2,fontolizumab,pipeline reviews
+STAT4,JAK-STAT,GWAS,,yes,3,,IIBDGC GWAS
+STAT1,interferon/macrophage,,,yes,3,,general
+IL27,IL-10 regulation,GWAS,,yes,3,,IIBDGC GWAS
+NCF2,innate sensing/autophagy,GWAS coding,,yes,2,NADPH oxidase; CGD-like IBD,Sazonovs 2022
+NCF4,innate sensing/autophagy,GWAS,,yes,3,NADPH oxidase,IIBDGC GWAS
+CYBB,innate sensing/autophagy,monogenic,,yes,3,CGD colitis,monogenic IBD
+XIAP,innate sensing/autophagy,monogenic,,yes,3,XLP2 IBD,monogenic IBD
+LACC1,macrophage signalling,monogenic,,yes,3,,monogenic IBD
+IL7R,IL-7 signalling,GWAS,,yes,2,,IIBDGC GWAS
+IL2RA,T-cell activation,GWAS,,yes,3,,IIBDGC GWAS
+CCL20,chemokine,GWAS,,yes,3,,IIBDGC GWAS
+PRDM1,T-cell activation,GWAS,,yes,3,,IIBDGC GWAS
+SMAD7,fibrosis/ECM,GWAS,trial,yes,2,mongersen,pipeline reviews
+TNFRSF6B,TNF signalling,GWAS,,yes,3,DcR3,IIBDGC GWAS
+PTPN2,JAK-STAT,GWAS,,yes,2,,IIBDGC GWAS
+SBNO2,IL-10 regulation,GWAS,,yes,3,,IIBDGC GWAS
+ORMDL3,metabolism,GWAS,,,3,,IIBDGC GWAS
+GPR35,metabolism,GWAS,,yes,3,,IIBDGC GWAS
+NKX2-3,stromal development,GWAS,,,3,,IIBDGC GWAS
+CXCL10,interferon/macrophage,,trial,yes,2,eldelumab,pipeline reviews
+CXCL8,neutrophil recruitment,,,yes,2,,general
+TLR9,innate sensing/autophagy,,trial,yes,3,cobitolimod,pipeline reviews
+NLRP3,IL-1/inflammasome,,,yes,2,,general
+IL1A,IL-1/inflammasome,,,yes,2,,general
+IL1RN,IL-1/inflammasome,,,yes,3,,general
+CSF2,myeloid activation,,trial,yes,3,sargramostim,pipeline reviews
+CSF1R,myeloid activation,,,yes,3,,general
+MMP9,fibrosis/ECM,,trial,yes,3,andecaliximab (UC),pipeline reviews
+PTGS2,prostaglandin,,,yes,3,,general
+PPARG,metabolism,,trial,yes,3,,pipeline reviews
+TIMP1,fibrosis/ECM,,,yes,3,,general
+MMP3,fibrosis/ECM,,,yes,3,,general
+CHI3L1,myeloid activation,,,yes,3,,general
+PTPN1,JAK-STAT,,,yes,3,IBDverse paper gene; up in macrophages FDR 1e-17,team list of IBDverse paper genes (Gianni; unverified)
+STAT2,interferon/macrophage,,,yes,3,IBDverse paper gene,team list of IBDverse paper genes (Gianni; unverified)
+CCL4,monocyte recruitment,,,yes,3,IBDverse paper gene; CCR5 ligand,team list of IBDverse paper genes (Gianni; unverified)
+CCL3,monocyte recruitment,,,yes,3,IBDverse paper gene; CCR5 ligand,team list of IBDverse paper genes (Gianni; unverified)
+PDPN,fibrosis/ECM,,,yes,3,inflammatory fibroblast marker; up in fibroblasts,team list of IBDverse paper genes (Gianni; unverified)
+PTAFR,myeloid activation,,,yes,3,IBDverse paper gene,team list of IBDverse paper genes (Gianni; unverified)
+SOD2,myeloid activation,,,yes,3,IBDverse paper gene (SOD2+ monocytes),team list of IBDverse paper genes (Gianni; unverified)
+HNF4A,epithelial barrier,GWAS,,,3,epithelial; not in our cell types,IIBDGC GWAS
+RNF186,epithelial barrier,GWAS coding,,,3,epithelial; not in our cell types,IIBDGC GWAS

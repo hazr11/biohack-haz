@@ -1,0 +1,17 @@
+*.h5ad
+*.h5
+data/
+*.csv
+!submission/*.csv
+*_report.txt
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+biohack-env/
+.DS_Store
+
+# Claude analysis outputs (small CSVs)
+!evidence/*.csv
+!results/*.csv
+!results/de/*.csv
